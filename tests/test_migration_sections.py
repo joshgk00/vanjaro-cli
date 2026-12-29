@@ -948,7 +948,7 @@ def test_no_background_image_when_no_inline_styles():
     assert len(bg_images) == 0
 
 
-def test_collect_image_urls_includes_background_images():
+def test_collect_image_urls_includes_extracted_background_images():
     """collect_image_urls should include background-image URLs."""
     html = _wrap(
         """
