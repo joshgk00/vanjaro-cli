@@ -459,7 +459,7 @@ def _complete_contract(root: Path) -> Path:
     policy = root / "release" / "compatibility-policy.json"
     source_file = root / "evidence" / "source-tree.txt"
     source_file.parent.mkdir(parents=True, exist_ok=True)
-    source_file.write_text("synthetic source identity\n", encoding="utf-8")
+    source_file.write_bytes(b"synthetic source identity\r\n")
     source_records = [_ref(root, source_file)]
     control_ids = {
         "structured_diagnostics": ("tests/test_controls.py::test_structured_diagnostics",),

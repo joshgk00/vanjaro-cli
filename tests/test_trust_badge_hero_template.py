@@ -40,7 +40,7 @@ from vanjaro_cli.utils.block_compose import apply_overrides
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 TEMPLATE_PATH = PROJECT_ROOT / "artifacts" / "block-templates" / "Heroes" / "trust-badge-hero.json"
 VALIDATOR_SCRIPT = (
-    PROJECT_ROOT / ".agents" / "skills" / "block-template-author" / "scripts" / "validate_template.py"
+    PROJECT_ROOT / ".claude" / "skills" / "block-template-author" / "scripts" / "validate_template.py"
 )
 REAL_PAGE = PROJECT_ROOT / "tests" / "fixtures" / "real-sources" / "quality-hc-home-real.html"
 BADGE_HERO = "Heroes/trust-badge-hero"
