@@ -28,7 +28,7 @@ from vanjaro_cli.utils.block_compose import apply_overrides, check_overflow, enu
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 TEMPLATE_PATH = PROJECT_ROOT / "artifacts" / "block-templates" / "Cards" / "feature-cards-3up.json"
 VALIDATOR_SCRIPT = (
-    PROJECT_ROOT / ".agents" / "skills" / "block-template-author" / "scripts" / "validate_template.py"
+    PROJECT_ROOT / ".claude" / "skills" / "block-template-author" / "scripts" / "validate_template.py"
 )
 
 
